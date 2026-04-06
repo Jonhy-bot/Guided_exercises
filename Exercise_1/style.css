@@ -1,0 +1,45 @@
+/* Estilos generales */
+.container {
+    display: grid;
+    /*grid-template-columns: 50px 100px 150px 200px 250px;
+    grid-template-rows: auto;
+    grid-template-areas: 
+"header header header header header"
+"main main . sidebar sidebar"
+"footer footer footer footer footer";*/
+    /*grid-template-columns: 1fr 1fr 1fr;*/
+    grid-template-columns: auto auto; 
+    gap: 10px;
+
+    
+}
+
+/* Secciones */
+.header {
+    grid-area: header;
+    background: linear-gradient(135deg, #3a86ff, #8338ec);
+}
+
+.main {
+    grid-area: main;
+    background-color: #1d3557;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: #457b9d;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #e63946;
+    text-align: center;
+}
+.item {
+    background-color: #f1faee;
+    padding: 20px;
+    border-radius: 5px;
+}
+.item1 {
+    background-color: #a8dadc;
+}
